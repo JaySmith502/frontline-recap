@@ -1,0 +1,102 @@
+# Profile: small general contractor. Foremen call once at the end of the work day.
+# Everything under demo_seed is fictional.
+key: construction_eod
+version: 1
+description: End-of-day recap calls from site foremen at a small general contractor.
+
+caller:
+  role: foreman
+  trigger: end_of_day
+  target_minutes: 4
+  job_noun: job
+
+agent:
+  name: Sam
+  voice_id: ""                  # set per tenant; pick in the Retell dashboard
+  language: en-US
+  model: claude-5.5-haiku
+  max_call_minutes: 20
+  end_after_silence_seconds: 45
+  responsiveness: 0.4
+  interruption_sensitivity: 0.3
+  enable_backchannel: true
+
+opener:
+  with_job: "How'd the {job_noun} go today?"
+  without_job: "Which {job_noun} were you on today, and how'd it go?"
+
+coverage:
+  - key: progress
+    ask: "How far did the crew get today? Anything finished or started?"
+  - key: crew
+    ask: "Was everybody there who should have been, subs included?"
+  - key: materials
+    ask: "Any deliveries late, short, or wrong?"
+  - key: inspections
+    ask: "Any inspections today, or anything the owner asked for?"
+  - key: site_conditions
+    ask: "Anything unsafe, or anything with the equipment I should pass along?"
+  - key: tomorrow
+    ask: "Anything blocking tomorrow?"
+
+entity_kinds:
+  - key: site
+    label: Job site
+  - key: machine
+    label: Machine or tool
+  - key: subcontractor
+    label: Subcontractor
+  - key: supplier
+    label: Supplier
+
+event_types:
+  job_fact: [progress, inspection_passed, inspection_failed, scope_change]
+  problem: [delay, weather, material_short, rework, access]
+  customer_signal: [compliment, complaint, change_request]
+  equipment: [breakdown, maintenance_due, damage]
+  staffing: [no_show, short_staffed]
+  safety: [observation, near_miss, injury]
+  idea: []
+  follow_up: [owner, office, caller]
+
+alerts:
+  - when: { type: safety, subtype: injury }
+    action: immediate
+
+digest:
+  local_time: "05:00"
+  sections:
+    - needs_decision
+    - what_happened
+    - open_items
+    - follow_ups
+    - new_names
+    - coverage
+  lead_with: safety
+
+retell_post_call_fields:
+  - name: incident_reported
+    type: boolean
+    description: True if the caller reported an injury or a serious safety incident.
+  - name: recap_given
+    type: boolean
+    description: False if the caller hung up early, was a wrong number, or gave no recap.
+
+demo_seed:
+  tenant:
+    name: Example Ridgeline Builders
+    timezone: America/Denver
+    digest_recipients: [office@example.net]
+    alert_recipients: [office@example.net]
+    retell_agent_id: agent_example_ridgeline_builders
+    phone_numbers: ["+17205550100"]
+  people:
+    - { name: Ana Pruitt, phone_e164: "+17205550101", role: foreman }
+    - { name: Wes Hollander, phone_e164: "+17205550102", role: foreman }
+  entities:
+    - { kind: site, name: Juniper Street Duplex, aliases: [Juniper Street, the duplex] }
+    - { kind: site, name: Aspen Hollow Clinic, aliases: [the clinic] }
+    - { kind: machine, name: Skid Steer 3, aliases: [the skid steer] }
+    - { kind: machine, name: Mini Excavator 1, aliases: [the mini ex] }
+    - { kind: subcontractor, name: Kestrel Wire Electric, aliases: [Kestrel] }
+    - { kind: supplier, name: Quarry Lane Lumber, aliases: [Quarry Lane, the lumber yard] }

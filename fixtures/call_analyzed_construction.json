@@ -1,0 +1,1265 @@
+{
+  "event": "call_analyzed",
+  "call": {
+    "call_type": "phone_call",
+    "from_number": "+17205550101",
+    "to_number": "+17205550100",
+    "direction": "inbound",
+    "call_id": "call_example_ridgeline_0001",
+    "agent_id": "agent_example_ridgeline_builders",
+    "agent_version": 1,
+    "call_status": "ended",
+    "metadata": {},
+    "retell_llm_dynamic_variables": {
+      "caller_name": "Ana",
+      "call_status": "FIRST_CALL"
+    },
+    "start_timestamp": 1797635000000,
+    "end_timestamp": 1797635089460,
+    "duration_ms": 89460,
+    "disconnection_reason": "user_hangup",
+    "transcript": "Agent: Hey Ana, it's Sam on the Example Ridgeline Builders recap line. Quick heads up, this call's recorded so I can write it up for the office. How'd the job go today?\nUser: Good day mostly. We finished framing the second floor at Juniper Street, so we're on track for sheathing Monday.\nAgent: Nice. Anything with deliveries?\nUser: Quarry Lane shorted us again. We ordered forty of the two by tens and got twenty eight. I called them and they said Thursday.\nAgent: Got it, twelve short from Quarry Lane. Any inspections today?\nUser: Yeah, rough electrical passed. Kestrel's guys did a clean job, the inspector said so.\nAgent: Good to hear. Anything unsafe, or anything with the equipment?\nUser: The skid steer is leaking hydraulic fluid again, there's a puddle under it every morning. And one of the new laborers tweaked his back lifting a header. He sat out the afternoon, I told him to get it looked at.\nAgent: Okay, I'll flag the back injury to the office right away. Was everyone there who should have been?\nUser: Everybody showed. Oh, and the owner asked if we can move the kitchen window. Also a guy from Pinecrest Concrete stopped by asking about the clinic pour.\nAgent: I'll pass both along. Anything else?\nUser: Off the record, I don't think the new laborer is going to last. Don't write that down.\nAgent: Okay, I'll leave that out. Thanks, Ana.\nUser: Thanks, Sam.\n",
+    "transcript_object": [
+      {
+        "role": "agent",
+        "content": "Hey Ana, it's Sam on the Example Ridgeline Builders recap line. Quick heads up, this call's recorded so I can write it up for the office. How'd the job go today?",
+        "words": [
+          {
+            "word": "Hey",
+            "start": 0.4,
+            "end": 0.68
+          },
+          {
+            "word": "Ana,",
+            "start": 0.74,
+            "end": 1.02
+          },
+          {
+            "word": "it's",
+            "start": 1.08,
+            "end": 1.36
+          },
+          {
+            "word": "Sam",
+            "start": 1.42,
+            "end": 1.7
+          },
+          {
+            "word": "on",
+            "start": 1.76,
+            "end": 2.04
+          },
+          {
+            "word": "the",
+            "start": 2.1,
+            "end": 2.38
+          },
+          {
+            "word": "Example",
+            "start": 2.44,
+            "end": 2.72
+          },
+          {
+            "word": "Ridgeline",
+            "start": 2.78,
+            "end": 3.06
+          },
+          {
+            "word": "Builders",
+            "start": 3.12,
+            "end": 3.4
+          },
+          {
+            "word": "recap",
+            "start": 3.46,
+            "end": 3.74
+          },
+          {
+            "word": "line.",
+            "start": 3.8,
+            "end": 4.08
+          },
+          {
+            "word": "Quick",
+            "start": 4.14,
+            "end": 4.42
+          },
+          {
+            "word": "heads",
+            "start": 4.48,
+            "end": 4.76
+          },
+          {
+            "word": "up,",
+            "start": 4.82,
+            "end": 5.1
+          },
+          {
+            "word": "this",
+            "start": 5.16,
+            "end": 5.44
+          },
+          {
+            "word": "call's",
+            "start": 5.5,
+            "end": 5.78
+          },
+          {
+            "word": "recorded",
+            "start": 5.84,
+            "end": 6.12
+          },
+          {
+            "word": "so",
+            "start": 6.18,
+            "end": 6.46
+          },
+          {
+            "word": "I",
+            "start": 6.52,
+            "end": 6.8
+          },
+          {
+            "word": "can",
+            "start": 6.86,
+            "end": 7.14
+          },
+          {
+            "word": "write",
+            "start": 7.2,
+            "end": 7.48
+          },
+          {
+            "word": "it",
+            "start": 7.54,
+            "end": 7.82
+          },
+          {
+            "word": "up",
+            "start": 7.88,
+            "end": 8.16
+          },
+          {
+            "word": "for",
+            "start": 8.22,
+            "end": 8.5
+          },
+          {
+            "word": "the",
+            "start": 8.56,
+            "end": 8.84
+          },
+          {
+            "word": "office.",
+            "start": 8.9,
+            "end": 9.18
+          },
+          {
+            "word": "How'd",
+            "start": 9.24,
+            "end": 9.52
+          },
+          {
+            "word": "the",
+            "start": 9.58,
+            "end": 9.86
+          },
+          {
+            "word": "job",
+            "start": 9.92,
+            "end": 10.2
+          },
+          {
+            "word": "go",
+            "start": 10.26,
+            "end": 10.54
+          },
+          {
+            "word": "today?",
+            "start": 10.6,
+            "end": 10.88
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Good day mostly. We finished framing the second floor at Juniper Street, so we're on track for sheathing Monday.",
+        "words": [
+          {
+            "word": "Good",
+            "start": 11.74,
+            "end": 12.02
+          },
+          {
+            "word": "day",
+            "start": 12.08,
+            "end": 12.36
+          },
+          {
+            "word": "mostly.",
+            "start": 12.42,
+            "end": 12.7
+          },
+          {
+            "word": "We",
+            "start": 12.76,
+            "end": 13.04
+          },
+          {
+            "word": "finished",
+            "start": 13.1,
+            "end": 13.38
+          },
+          {
+            "word": "framing",
+            "start": 13.44,
+            "end": 13.72
+          },
+          {
+            "word": "the",
+            "start": 13.78,
+            "end": 14.06
+          },
+          {
+            "word": "second",
+            "start": 14.12,
+            "end": 14.4
+          },
+          {
+            "word": "floor",
+            "start": 14.46,
+            "end": 14.74
+          },
+          {
+            "word": "at",
+            "start": 14.8,
+            "end": 15.08
+          },
+          {
+            "word": "Juniper",
+            "start": 15.14,
+            "end": 15.42
+          },
+          {
+            "word": "Street,",
+            "start": 15.48,
+            "end": 15.76
+          },
+          {
+            "word": "so",
+            "start": 15.82,
+            "end": 16.1
+          },
+          {
+            "word": "we're",
+            "start": 16.16,
+            "end": 16.44
+          },
+          {
+            "word": "on",
+            "start": 16.5,
+            "end": 16.78
+          },
+          {
+            "word": "track",
+            "start": 16.84,
+            "end": 17.12
+          },
+          {
+            "word": "for",
+            "start": 17.18,
+            "end": 17.46
+          },
+          {
+            "word": "sheathing",
+            "start": 17.52,
+            "end": 17.8
+          },
+          {
+            "word": "Monday.",
+            "start": 17.86,
+            "end": 18.14
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Nice. Anything with deliveries?",
+        "words": [
+          {
+            "word": "Nice.",
+            "start": 19.0,
+            "end": 19.28
+          },
+          {
+            "word": "Anything",
+            "start": 19.34,
+            "end": 19.62
+          },
+          {
+            "word": "with",
+            "start": 19.68,
+            "end": 19.96
+          },
+          {
+            "word": "deliveries?",
+            "start": 20.02,
+            "end": 20.3
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Quarry Lane shorted us again. We ordered forty of the two by tens and got twenty eight. I called them and they said Thursday.",
+        "words": [
+          {
+            "word": "Quarry",
+            "start": 21.16,
+            "end": 21.44
+          },
+          {
+            "word": "Lane",
+            "start": 21.5,
+            "end": 21.78
+          },
+          {
+            "word": "shorted",
+            "start": 21.84,
+            "end": 22.12
+          },
+          {
+            "word": "us",
+            "start": 22.18,
+            "end": 22.46
+          },
+          {
+            "word": "again.",
+            "start": 22.52,
+            "end": 22.8
+          },
+          {
+            "word": "We",
+            "start": 22.86,
+            "end": 23.14
+          },
+          {
+            "word": "ordered",
+            "start": 23.2,
+            "end": 23.48
+          },
+          {
+            "word": "forty",
+            "start": 23.54,
+            "end": 23.82
+          },
+          {
+            "word": "of",
+            "start": 23.88,
+            "end": 24.16
+          },
+          {
+            "word": "the",
+            "start": 24.22,
+            "end": 24.5
+          },
+          {
+            "word": "two",
+            "start": 24.56,
+            "end": 24.84
+          },
+          {
+            "word": "by",
+            "start": 24.9,
+            "end": 25.18
+          },
+          {
+            "word": "tens",
+            "start": 25.24,
+            "end": 25.52
+          },
+          {
+            "word": "and",
+            "start": 25.58,
+            "end": 25.86
+          },
+          {
+            "word": "got",
+            "start": 25.92,
+            "end": 26.2
+          },
+          {
+            "word": "twenty",
+            "start": 26.26,
+            "end": 26.54
+          },
+          {
+            "word": "eight.",
+            "start": 26.6,
+            "end": 26.88
+          },
+          {
+            "word": "I",
+            "start": 26.94,
+            "end": 27.22
+          },
+          {
+            "word": "called",
+            "start": 27.28,
+            "end": 27.56
+          },
+          {
+            "word": "them",
+            "start": 27.62,
+            "end": 27.9
+          },
+          {
+            "word": "and",
+            "start": 27.96,
+            "end": 28.24
+          },
+          {
+            "word": "they",
+            "start": 28.3,
+            "end": 28.58
+          },
+          {
+            "word": "said",
+            "start": 28.64,
+            "end": 28.92
+          },
+          {
+            "word": "Thursday.",
+            "start": 28.98,
+            "end": 29.26
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Got it, twelve short from Quarry Lane. Any inspections today?",
+        "words": [
+          {
+            "word": "Got",
+            "start": 30.12,
+            "end": 30.4
+          },
+          {
+            "word": "it,",
+            "start": 30.46,
+            "end": 30.74
+          },
+          {
+            "word": "twelve",
+            "start": 30.8,
+            "end": 31.08
+          },
+          {
+            "word": "short",
+            "start": 31.14,
+            "end": 31.42
+          },
+          {
+            "word": "from",
+            "start": 31.48,
+            "end": 31.76
+          },
+          {
+            "word": "Quarry",
+            "start": 31.82,
+            "end": 32.1
+          },
+          {
+            "word": "Lane.",
+            "start": 32.16,
+            "end": 32.44
+          },
+          {
+            "word": "Any",
+            "start": 32.5,
+            "end": 32.78
+          },
+          {
+            "word": "inspections",
+            "start": 32.84,
+            "end": 33.12
+          },
+          {
+            "word": "today?",
+            "start": 33.18,
+            "end": 33.46
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Yeah, rough electrical passed. Kestrel's guys did a clean job, the inspector said so.",
+        "words": [
+          {
+            "word": "Yeah,",
+            "start": 34.32,
+            "end": 34.6
+          },
+          {
+            "word": "rough",
+            "start": 34.66,
+            "end": 34.94
+          },
+          {
+            "word": "electrical",
+            "start": 35.0,
+            "end": 35.28
+          },
+          {
+            "word": "passed.",
+            "start": 35.34,
+            "end": 35.62
+          },
+          {
+            "word": "Kestrel's",
+            "start": 35.68,
+            "end": 35.96
+          },
+          {
+            "word": "guys",
+            "start": 36.02,
+            "end": 36.3
+          },
+          {
+            "word": "did",
+            "start": 36.36,
+            "end": 36.64
+          },
+          {
+            "word": "a",
+            "start": 36.7,
+            "end": 36.98
+          },
+          {
+            "word": "clean",
+            "start": 37.04,
+            "end": 37.32
+          },
+          {
+            "word": "job,",
+            "start": 37.38,
+            "end": 37.66
+          },
+          {
+            "word": "the",
+            "start": 37.72,
+            "end": 38.0
+          },
+          {
+            "word": "inspector",
+            "start": 38.06,
+            "end": 38.34
+          },
+          {
+            "word": "said",
+            "start": 38.4,
+            "end": 38.68
+          },
+          {
+            "word": "so.",
+            "start": 38.74,
+            "end": 39.02
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Good to hear. Anything unsafe, or anything with the equipment?",
+        "words": [
+          {
+            "word": "Good",
+            "start": 39.88,
+            "end": 40.16
+          },
+          {
+            "word": "to",
+            "start": 40.22,
+            "end": 40.5
+          },
+          {
+            "word": "hear.",
+            "start": 40.56,
+            "end": 40.84
+          },
+          {
+            "word": "Anything",
+            "start": 40.9,
+            "end": 41.18
+          },
+          {
+            "word": "unsafe,",
+            "start": 41.24,
+            "end": 41.52
+          },
+          {
+            "word": "or",
+            "start": 41.58,
+            "end": 41.86
+          },
+          {
+            "word": "anything",
+            "start": 41.92,
+            "end": 42.2
+          },
+          {
+            "word": "with",
+            "start": 42.26,
+            "end": 42.54
+          },
+          {
+            "word": "the",
+            "start": 42.6,
+            "end": 42.88
+          },
+          {
+            "word": "equipment?",
+            "start": 42.94,
+            "end": 43.22
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "The skid steer is leaking hydraulic fluid again, there's a puddle under it every morning. And one of the new laborers tweaked his back lifting a header. He sat out the afternoon, I told him to get it looked at.",
+        "words": [
+          {
+            "word": "The",
+            "start": 44.08,
+            "end": 44.36
+          },
+          {
+            "word": "skid",
+            "start": 44.42,
+            "end": 44.7
+          },
+          {
+            "word": "steer",
+            "start": 44.76,
+            "end": 45.04
+          },
+          {
+            "word": "is",
+            "start": 45.1,
+            "end": 45.38
+          },
+          {
+            "word": "leaking",
+            "start": 45.44,
+            "end": 45.72
+          },
+          {
+            "word": "hydraulic",
+            "start": 45.78,
+            "end": 46.06
+          },
+          {
+            "word": "fluid",
+            "start": 46.12,
+            "end": 46.4
+          },
+          {
+            "word": "again,",
+            "start": 46.46,
+            "end": 46.74
+          },
+          {
+            "word": "there's",
+            "start": 46.8,
+            "end": 47.08
+          },
+          {
+            "word": "a",
+            "start": 47.14,
+            "end": 47.42
+          },
+          {
+            "word": "puddle",
+            "start": 47.48,
+            "end": 47.76
+          },
+          {
+            "word": "under",
+            "start": 47.82,
+            "end": 48.1
+          },
+          {
+            "word": "it",
+            "start": 48.16,
+            "end": 48.44
+          },
+          {
+            "word": "every",
+            "start": 48.5,
+            "end": 48.78
+          },
+          {
+            "word": "morning.",
+            "start": 48.84,
+            "end": 49.12
+          },
+          {
+            "word": "And",
+            "start": 49.18,
+            "end": 49.46
+          },
+          {
+            "word": "one",
+            "start": 49.52,
+            "end": 49.8
+          },
+          {
+            "word": "of",
+            "start": 49.86,
+            "end": 50.14
+          },
+          {
+            "word": "the",
+            "start": 50.2,
+            "end": 50.48
+          },
+          {
+            "word": "new",
+            "start": 50.54,
+            "end": 50.82
+          },
+          {
+            "word": "laborers",
+            "start": 50.88,
+            "end": 51.16
+          },
+          {
+            "word": "tweaked",
+            "start": 51.22,
+            "end": 51.5
+          },
+          {
+            "word": "his",
+            "start": 51.56,
+            "end": 51.84
+          },
+          {
+            "word": "back",
+            "start": 51.9,
+            "end": 52.18
+          },
+          {
+            "word": "lifting",
+            "start": 52.24,
+            "end": 52.52
+          },
+          {
+            "word": "a",
+            "start": 52.58,
+            "end": 52.86
+          },
+          {
+            "word": "header.",
+            "start": 52.92,
+            "end": 53.2
+          },
+          {
+            "word": "He",
+            "start": 53.26,
+            "end": 53.54
+          },
+          {
+            "word": "sat",
+            "start": 53.6,
+            "end": 53.88
+          },
+          {
+            "word": "out",
+            "start": 53.94,
+            "end": 54.22
+          },
+          {
+            "word": "the",
+            "start": 54.28,
+            "end": 54.56
+          },
+          {
+            "word": "afternoon,",
+            "start": 54.62,
+            "end": 54.9
+          },
+          {
+            "word": "I",
+            "start": 54.96,
+            "end": 55.24
+          },
+          {
+            "word": "told",
+            "start": 55.3,
+            "end": 55.58
+          },
+          {
+            "word": "him",
+            "start": 55.64,
+            "end": 55.92
+          },
+          {
+            "word": "to",
+            "start": 55.98,
+            "end": 56.26
+          },
+          {
+            "word": "get",
+            "start": 56.32,
+            "end": 56.6
+          },
+          {
+            "word": "it",
+            "start": 56.66,
+            "end": 56.94
+          },
+          {
+            "word": "looked",
+            "start": 57.0,
+            "end": 57.28
+          },
+          {
+            "word": "at.",
+            "start": 57.34,
+            "end": 57.62
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Okay, I'll flag the back injury to the office right away. Was everyone there who should have been?",
+        "words": [
+          {
+            "word": "Okay,",
+            "start": 58.48,
+            "end": 58.76
+          },
+          {
+            "word": "I'll",
+            "start": 58.82,
+            "end": 59.1
+          },
+          {
+            "word": "flag",
+            "start": 59.16,
+            "end": 59.44
+          },
+          {
+            "word": "the",
+            "start": 59.5,
+            "end": 59.78
+          },
+          {
+            "word": "back",
+            "start": 59.84,
+            "end": 60.12
+          },
+          {
+            "word": "injury",
+            "start": 60.18,
+            "end": 60.46
+          },
+          {
+            "word": "to",
+            "start": 60.52,
+            "end": 60.8
+          },
+          {
+            "word": "the",
+            "start": 60.86,
+            "end": 61.14
+          },
+          {
+            "word": "office",
+            "start": 61.2,
+            "end": 61.48
+          },
+          {
+            "word": "right",
+            "start": 61.54,
+            "end": 61.82
+          },
+          {
+            "word": "away.",
+            "start": 61.88,
+            "end": 62.16
+          },
+          {
+            "word": "Was",
+            "start": 62.22,
+            "end": 62.5
+          },
+          {
+            "word": "everyone",
+            "start": 62.56,
+            "end": 62.84
+          },
+          {
+            "word": "there",
+            "start": 62.9,
+            "end": 63.18
+          },
+          {
+            "word": "who",
+            "start": 63.24,
+            "end": 63.52
+          },
+          {
+            "word": "should",
+            "start": 63.58,
+            "end": 63.86
+          },
+          {
+            "word": "have",
+            "start": 63.92,
+            "end": 64.2
+          },
+          {
+            "word": "been?",
+            "start": 64.26,
+            "end": 64.54
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Everybody showed. Oh, and the owner asked if we can move the kitchen window. Also a guy from Pinecrest Concrete stopped by asking about the clinic pour.",
+        "words": [
+          {
+            "word": "Everybody",
+            "start": 65.4,
+            "end": 65.68
+          },
+          {
+            "word": "showed.",
+            "start": 65.74,
+            "end": 66.02
+          },
+          {
+            "word": "Oh,",
+            "start": 66.08,
+            "end": 66.36
+          },
+          {
+            "word": "and",
+            "start": 66.42,
+            "end": 66.7
+          },
+          {
+            "word": "the",
+            "start": 66.76,
+            "end": 67.04
+          },
+          {
+            "word": "owner",
+            "start": 67.1,
+            "end": 67.38
+          },
+          {
+            "word": "asked",
+            "start": 67.44,
+            "end": 67.72
+          },
+          {
+            "word": "if",
+            "start": 67.78,
+            "end": 68.06
+          },
+          {
+            "word": "we",
+            "start": 68.12,
+            "end": 68.4
+          },
+          {
+            "word": "can",
+            "start": 68.46,
+            "end": 68.74
+          },
+          {
+            "word": "move",
+            "start": 68.8,
+            "end": 69.08
+          },
+          {
+            "word": "the",
+            "start": 69.14,
+            "end": 69.42
+          },
+          {
+            "word": "kitchen",
+            "start": 69.48,
+            "end": 69.76
+          },
+          {
+            "word": "window.",
+            "start": 69.82,
+            "end": 70.1
+          },
+          {
+            "word": "Also",
+            "start": 70.16,
+            "end": 70.44
+          },
+          {
+            "word": "a",
+            "start": 70.5,
+            "end": 70.78
+          },
+          {
+            "word": "guy",
+            "start": 70.84,
+            "end": 71.12
+          },
+          {
+            "word": "from",
+            "start": 71.18,
+            "end": 71.46
+          },
+          {
+            "word": "Pinecrest",
+            "start": 71.52,
+            "end": 71.8
+          },
+          {
+            "word": "Concrete",
+            "start": 71.86,
+            "end": 72.14
+          },
+          {
+            "word": "stopped",
+            "start": 72.2,
+            "end": 72.48
+          },
+          {
+            "word": "by",
+            "start": 72.54,
+            "end": 72.82
+          },
+          {
+            "word": "asking",
+            "start": 72.88,
+            "end": 73.16
+          },
+          {
+            "word": "about",
+            "start": 73.22,
+            "end": 73.5
+          },
+          {
+            "word": "the",
+            "start": 73.56,
+            "end": 73.84
+          },
+          {
+            "word": "clinic",
+            "start": 73.9,
+            "end": 74.18
+          },
+          {
+            "word": "pour.",
+            "start": 74.24,
+            "end": 74.52
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "I'll pass both along. Anything else?",
+        "words": [
+          {
+            "word": "I'll",
+            "start": 75.38,
+            "end": 75.66
+          },
+          {
+            "word": "pass",
+            "start": 75.72,
+            "end": 76.0
+          },
+          {
+            "word": "both",
+            "start": 76.06,
+            "end": 76.34
+          },
+          {
+            "word": "along.",
+            "start": 76.4,
+            "end": 76.68
+          },
+          {
+            "word": "Anything",
+            "start": 76.74,
+            "end": 77.02
+          },
+          {
+            "word": "else?",
+            "start": 77.08,
+            "end": 77.36
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Off the record, I don't think the new laborer is going to last. Don't write that down.",
+        "words": [
+          {
+            "word": "Off",
+            "start": 78.22,
+            "end": 78.5
+          },
+          {
+            "word": "the",
+            "start": 78.56,
+            "end": 78.84
+          },
+          {
+            "word": "record,",
+            "start": 78.9,
+            "end": 79.18
+          },
+          {
+            "word": "I",
+            "start": 79.24,
+            "end": 79.52
+          },
+          {
+            "word": "don't",
+            "start": 79.58,
+            "end": 79.86
+          },
+          {
+            "word": "think",
+            "start": 79.92,
+            "end": 80.2
+          },
+          {
+            "word": "the",
+            "start": 80.26,
+            "end": 80.54
+          },
+          {
+            "word": "new",
+            "start": 80.6,
+            "end": 80.88
+          },
+          {
+            "word": "laborer",
+            "start": 80.94,
+            "end": 81.22
+          },
+          {
+            "word": "is",
+            "start": 81.28,
+            "end": 81.56
+          },
+          {
+            "word": "going",
+            "start": 81.62,
+            "end": 81.9
+          },
+          {
+            "word": "to",
+            "start": 81.96,
+            "end": 82.24
+          },
+          {
+            "word": "last.",
+            "start": 82.3,
+            "end": 82.58
+          },
+          {
+            "word": "Don't",
+            "start": 82.64,
+            "end": 82.92
+          },
+          {
+            "word": "write",
+            "start": 82.98,
+            "end": 83.26
+          },
+          {
+            "word": "that",
+            "start": 83.32,
+            "end": 83.6
+          },
+          {
+            "word": "down.",
+            "start": 83.66,
+            "end": 83.94
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Okay, I'll leave that out. Thanks, Ana.",
+        "words": [
+          {
+            "word": "Okay,",
+            "start": 84.8,
+            "end": 85.08
+          },
+          {
+            "word": "I'll",
+            "start": 85.14,
+            "end": 85.42
+          },
+          {
+            "word": "leave",
+            "start": 85.48,
+            "end": 85.76
+          },
+          {
+            "word": "that",
+            "start": 85.82,
+            "end": 86.1
+          },
+          {
+            "word": "out.",
+            "start": 86.16,
+            "end": 86.44
+          },
+          {
+            "word": "Thanks,",
+            "start": 86.5,
+            "end": 86.78
+          },
+          {
+            "word": "Ana.",
+            "start": 86.84,
+            "end": 87.12
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Thanks, Sam.",
+        "words": [
+          {
+            "word": "Thanks,",
+            "start": 87.98,
+            "end": 88.26
+          },
+          {
+            "word": "Sam.",
+            "start": 88.32,
+            "end": 88.6
+          }
+        ]
+      }
+    ],
+    "data_storage_setting": "everything",
+    "call_analysis": {
+      "call_summary": "The foreman gave an end-of-day recap covering progress, a short delivery, an inspection, an equipment leak and a back injury.",
+      "in_voicemail": false,
+      "user_sentiment": "Neutral",
+      "call_successful": true,
+      "custom_analysis_data": {
+        "incident_reported": true,
+        "recap_given": true
+      }
+    }
+  }
+}

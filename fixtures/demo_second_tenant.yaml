@@ -1,0 +1,16 @@
+# A second fictional tenant on the limo_tours profile, seeded by `recap seed` so tenant
+# isolation can be checked against real rows. Every name, number and place is made up.
+tenant:
+  name: Example Hollow Ridge Shuttles
+  timezone: America/Chicago
+  digest_recipients: [office@example.org]
+  alert_recipients: [office@example.org]
+  retell_agent_id: agent_example_hollow_ridge
+  phone_numbers: ["+13125550100"]
+people:
+  # Same number as a driver at Example Bourbon Tours: phones are unique per tenant only.
+  - { name: Rosa Kettleman, phone_e164: "+15025550101", role: driver }
+  - { name: Theo Brannock, phone_e164: "+13125550177", role: driver }
+entities:
+  - { kind: stop, name: Millpond Cellars, aliases: [Millpond] }
+  - { kind: vehicle, name: Shuttle A, aliases: [the big shuttle] }

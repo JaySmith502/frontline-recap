@@ -1,0 +1,71 @@
+{
+  "recap": [
+    {"text": "Dana drove a group of ten celebrating a fortieth birthday; the guests were easy and happy.", "utterances": [2]},
+    {"text": "The Copper Run guide took the group into the barrel room, and the guests bought many bottles.", "utterances": [2, 4]},
+    {"text": "Old Limestone had double booked the two o'clock slot, so the group waited about 35 minutes and the last photo stop was skipped.", "utterances": [4, 6]},
+    {"text": "Priya, who organized the group, asked about two-day trips for a spring client event, and guests asked about Hollow Creek.", "utterances": [8]},
+    {"text": "The side door on the second Sprinter is sticking again and has to be slammed shut.", "utterances": [10]},
+    {"text": "Barrel Road had two vans at Copper Run and is about $20 a head cheaper, without hotel pickup.", "utterances": [12]},
+    {"text": "Dana thinks the new Old Limestone front desk worker does not know the job.", "utterances": [14]},
+    {"text": "The call ended normally.", "utterances": [99]}
+  ],
+  "events": [
+    {
+      "type": "customer_signal", "subtype": "compliment",
+      "text": "Guests loved the Copper Run guide, who took them into the barrel room; they bought many bottles.",
+      "needs_action": false,
+      "entities": [{"kind": "stop", "heard_as": "Copper Run", "ref": "E2"}],
+      "utterances": [2, 4], "confidence": 0.9
+    },
+    {
+      "type": "problem", "subtype": "delay",
+      "text": "Old Limestone double booked the two o'clock slot; the group waited about 35 minutes and skipped the last photo stop.",
+      "needs_action": true,
+      "entities": [{"kind": "stop", "heard_as": "Old Limestone", "ref": "E3"}],
+      "utterances": [4, 6, 99], "confidence": 0.85
+    },
+    {
+      "type": "customer_signal", "subtype": "buying_intent",
+      "text": "The group organizer asked whether the company runs two-day trips for a spring client event.",
+      "needs_action": true,
+      "entities": [{"kind": "organizer", "heard_as": "Priya", "ref": null}],
+      "utterances": [8], "confidence": 0.9
+    },
+    {
+      "type": "customer_signal", "subtype": "request",
+      "text": "Guests asked whether tours go out to Hollow Creek.",
+      "needs_action": false,
+      "entities": [{"kind": "stop", "heard_as": "Hollow Creek", "ref": null}],
+      "utterances": [8], "confidence": 0.8
+    },
+    {
+      "type": "equipment", "subtype": "fault",
+      "text": "The side door on Sprinter 2 is sticking again and has to be slammed to close.",
+      "needs_action": true,
+      "entities": [{"kind": "vehicle", "heard_as": "the second Sprinter", "ref": "E5"}],
+      "utterances": [10], "confidence": 0.95
+    },
+    {
+      "type": "market_intel", "subtype": "competitor",
+      "text": "Barrel Road had two vans at Copper Run and is about $20 a head cheaper, but does not pick up at the hotel.",
+      "needs_action": false,
+      "entities": [
+        {"kind": "competitor", "heard_as": "Barrel Road", "ref": "E1"},
+        {"kind": "stop", "heard_as": "Copper Run", "ref": "E2"}
+      ],
+      "utterances": [12], "confidence": 0.85
+    },
+    {
+      "type": "problem", "subtype": "vendor",
+      "text": "The new Old Limestone front desk worker seems untrained.",
+      "needs_action": false,
+      "entities": [{"kind": "stop", "heard_as": "Old Limestone", "ref": "E3"}],
+      "utterances": [14], "confidence": 0.6
+    }
+  ],
+  "opened_items": [
+    {"text": "Sprinter 2 side door sticks and has to be slammed shut.", "subject_ref": "E5", "utterances": [10]}
+  ],
+  "closed_items": [],
+  "off_record": [{"start": 14, "end": 15}]
+}

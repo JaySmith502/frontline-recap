@@ -1,0 +1,78 @@
+{
+  "recap": [
+    {"text": "The crew finished framing the second floor at Juniper Street; sheathing starts Monday.", "utterances": [2]},
+    {"text": "Quarry Lane delivered 28 of the 40 two-by-tens ordered and promised the rest Thursday.", "utterances": [4]},
+    {"text": "Rough electrical passed inspection; the inspector praised Kestrel's work.", "utterances": [6]},
+    {"text": "The skid steer is leaking hydraulic fluid again.", "utterances": [8]},
+    {"text": "A new laborer hurt his back lifting a header and sat out the afternoon.", "utterances": [8]},
+    {"text": "The owner asked to move the kitchen window, and Pinecrest Concrete asked about the clinic pour.", "utterances": [10]},
+    {"text": "Ana doubts the new laborer will last.", "utterances": [12]}
+  ],
+  "events": [
+    {
+      "type": "job_fact", "subtype": "progress",
+      "text": "Second-floor framing at Juniper Street is finished; sheathing starts Monday.",
+      "needs_action": false,
+      "entities": [{"kind": "site", "heard_as": "Juniper Street", "ref": "E4"}],
+      "utterances": [2], "confidence": 0.9
+    },
+    {
+      "type": "problem", "subtype": "material_short",
+      "text": "Quarry Lane delivered 28 of 40 two-by-tens; the rest is promised for Thursday.",
+      "needs_action": true,
+      "entities": [{"kind": "supplier", "heard_as": "Quarry Lane", "ref": "E6"}],
+      "utterances": [4], "confidence": 0.9
+    },
+    {
+      "type": "job_fact", "subtype": "inspection_passed",
+      "text": "Rough electrical passed inspection.",
+      "needs_action": false,
+      "entities": [{"kind": "subcontractor", "heard_as": "Kestrel", "ref": "E5"}],
+      "utterances": [6], "confidence": 0.95
+    },
+    {
+      "type": "equipment", "subtype": "breakdown",
+      "text": "The skid steer is leaking hydraulic fluid again.",
+      "needs_action": true,
+      "entities": [{"kind": "machine", "heard_as": "the skid steer", "ref": "E2"}],
+      "utterances": [8], "confidence": 0.9
+    },
+    {
+      "type": "safety", "subtype": "injury",
+      "text": "A new laborer hurt his back lifting a header and sat out the afternoon.",
+      "needs_action": true,
+      "entities": [],
+      "utterances": [8], "confidence": 0.9
+    },
+    {
+      "type": "customer_signal", "subtype": "change_request",
+      "text": "The owner asked whether the kitchen window can move.",
+      "needs_action": true,
+      "entities": [],
+      "utterances": [10], "confidence": 0.85
+    },
+    {
+      "type": "follow_up", "subtype": "office",
+      "text": "Pinecrest Concrete asked about the clinic pour.",
+      "needs_action": true,
+      "entities": [
+        {"kind": "subcontractor", "heard_as": "Pinecrest Concrete", "ref": null},
+        {"kind": "site", "heard_as": "the clinic", "ref": "E3"}
+      ],
+      "utterances": [10], "confidence": 0.8
+    },
+    {
+      "type": "staffing", "subtype": "short_staffed",
+      "text": "The new laborer may not last.",
+      "needs_action": false,
+      "entities": [],
+      "utterances": [12], "confidence": 0.5
+    }
+  ],
+  "opened_items": [
+    {"text": "Skid steer leaks hydraulic fluid.", "subject_ref": "E2", "utterances": [8]},
+    {"text": "Twelve two-by-tens still owed by Quarry Lane.", "subject_ref": "E6", "utterances": [4]}
+  ],
+  "closed_items": [],
+  "off_record": [{"start": 12, "end": 13}]
+}

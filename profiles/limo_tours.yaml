@@ -1,0 +1,105 @@
+# Profile: bourbon tour limo company. Drivers call after each tour.
+# Everything under demo_seed is fictional.
+key: limo_tours
+version: 1
+description: After-tour recap calls from drivers at a tour and limo operator.
+
+caller:
+  role: driver
+  trigger: after_job            # after_job | end_of_day
+  target_minutes: 3
+  job_noun: tour                # how the agent refers to a job
+
+agent:
+  name: June
+  voice_id: ""                  # set per tenant; pick in the Retell dashboard
+  language: en-US
+  model: claude-5.5-haiku       # a small fast model from Retell's hosted roster
+  max_call_minutes: 20
+  end_after_silence_seconds: 45
+  # Starting points for a listening agent. Tune on real test calls.
+  responsiveness: 0.4
+  interruption_sensitivity: 0.3
+  enable_backchannel: true
+
+opener:
+  with_job: "How'd the {job_noun} go today?"
+  without_job: "Which {job_noun} are you calling about, and how'd it go?"
+
+# The agent tracks these silently and asks only about what has not come up.
+coverage:
+  - key: guests
+    ask: "What were the guests like? Any occasion?"
+  - key: stops
+    ask: "How did the stops go? Anything run late or stand out?"
+  - key: requests
+    ask: "Did anybody ask for something we don't do, or mention booking again?"
+  - key: vehicle
+    ask: "Anything with the vehicle I should pass along?"
+  - key: other_operators
+    ask: "Hear or see anything about other tour companies out there?"
+  - key: ideas
+    ask: "Anything you'd change for next time?"
+
+entity_kinds:
+  - key: stop
+    label: Distillery or other stop
+  - key: vehicle
+    label: Vehicle
+  - key: organizer
+    label: Group organizer or booking contact
+  - key: competitor
+    label: Other tour operator
+
+event_types:
+  job_fact: [completed, late_start, route_change]
+  problem: [delay, vendor, access]
+  customer_signal: [compliment, complaint, request, buying_intent]
+  equipment: [fault, maintenance_due, damage]
+  staffing: [no_show, short_staffed]
+  safety: [observation, near_miss, injury]
+  market_intel: [competitor, pricing, demand]
+  idea: []
+  follow_up: [owner, office, caller]
+
+alerts:
+  - when: { type: safety, subtype: injury }
+    action: immediate
+
+digest:
+  local_time: "05:30"
+  sections:
+    - needs_decision
+    - what_happened
+    - follow_ups
+    - open_items
+    - new_names
+    - coverage
+  lead_with: customer_signal    # event type shown first inside what_happened
+
+retell_post_call_fields:
+  - name: incident_reported
+    type: boolean
+    description: True if the caller reported an injury or a serious safety incident.
+  - name: recap_given
+    type: boolean
+    description: False if the caller hung up early, was a wrong number, or gave no recap.
+
+demo_seed:
+  tenant:
+    name: Example Bourbon Tours
+    timezone: America/Kentucky/Louisville
+    digest_recipients: [owner@example.com]
+    alert_recipients: [owner@example.com]
+    retell_agent_id: agent_example_bourbon_tours   # matches fixtures/call_*.json
+    phone_numbers: ["+15025550100"]
+  people:
+    - { name: Dana Whitfield, phone_e164: "+15025550101", role: driver }
+    - { name: Marcus Oyelaran, phone_e164: "+15025550102", role: driver }
+  entities:
+    - { kind: stop, name: Old Limestone Distillery, aliases: [Old Limestone] }
+    - { kind: stop, name: Copper Run Distillery, aliases: [Copper Run] }
+    - { kind: stop, name: Rickhouse No. 9, aliases: [Rickhouse Nine, the Rickhouse] }
+    - { kind: vehicle, name: Sprinter 2, aliases: [the second Sprinter, van two] }
+    - { kind: vehicle, name: Stretch 1, aliases: [the stretch] }
+    - { kind: competitor, name: Barrel Road Tours, aliases: [Barrel Road] }

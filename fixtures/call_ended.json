@@ -1,0 +1,1897 @@
+{
+  "event": "call_ended",
+  "call": {
+    "call_type": "phone_call",
+    "from_number": "+15025550101",
+    "to_number": "+15025550100",
+    "direction": "inbound",
+    "call_id": "call_example_bourbon_0001",
+    "agent_id": "agent_example_bourbon_tours",
+    "agent_version": 1,
+    "call_status": "ended",
+    "metadata": {},
+    "retell_llm_dynamic_variables": {
+      "caller_name": "Dana",
+      "call_status": "FIRST_CALL"
+    },
+    "start_timestamp": 1797546000000,
+    "end_timestamp": 1797546130700,
+    "duration_ms": 130700,
+    "disconnection_reason": "user_hangup",
+    "transcript": "Agent: Hey Dana, it's June on the Example Bourbon Tours recap line. Quick heads up, this call's recorded so I can write it up for the office. How'd the tour go today?\nUser: Pretty good overall. It was that group of ten, a fortieth birthday. Real easy bunch. They loved Copper Run, like, would not stop talking about the guide there.\nAgent: Mm-hmm. What did they like about it?\nUser: She took them back into the barrel room, which I guess isn't on the normal tour. They bought a pile of bottles after. Old Limestone was the rough one though. We got there on time and still waited, I want to say thirty-five minutes, because they'd double booked the two o'clock slot.\nAgent: Got it. Did that throw off the rest of the day?\nUser: We had to skip the last photo stop to get them to dinner on time. Nobody complained but I felt bad.\nAgent: That makes sense. Did anybody mention booking again, or ask for anything we don't do?\nUser: Yeah, actually. The one who set it all up, Priya, she said her company does a client thing every spring and asked if we do two-day trips. I told her to call the office. Oh, and a couple of them asked if we go out to Hollow Creek. I'd never heard of it.\nAgent: Okay, I'll pass both of those along. Anything with the vehicle?\nUser: The side door on the second Sprinter is sticking again. You have to slam it. Somebody's going to think it's closed when it isn't.\nAgent: Got it, the side door on the second Sprinter. Hear or see anything about other tour companies out there?\nUser: Barrel Road had two vans at Copper Run. One of our guests said they'd priced them out and Barrel Road was about twenty bucks a head cheaper, but they don't do pickup at the hotel.\nAgent: Good to know. Anything else before I let you go?\nUser: Off the record, I think the new guy at the Old Limestone front desk has no idea what he's doing. Don't write that down.\nAgent: Okay, I'll leave that out. Thanks, Dana. I'll pass the rest along.\nUser: Thanks, June.\n",
+    "transcript_object": [
+      {
+        "role": "agent",
+        "content": "Hey Dana, it's June on the Example Bourbon Tours recap line. Quick heads up, this call's recorded so I can write it up for the office. How'd the tour go today?",
+        "words": [
+          {
+            "word": "Hey",
+            "start": 0.4,
+            "end": 0.68
+          },
+          {
+            "word": "Dana,",
+            "start": 0.74,
+            "end": 1.02
+          },
+          {
+            "word": "it's",
+            "start": 1.08,
+            "end": 1.36
+          },
+          {
+            "word": "June",
+            "start": 1.42,
+            "end": 1.7
+          },
+          {
+            "word": "on",
+            "start": 1.76,
+            "end": 2.04
+          },
+          {
+            "word": "the",
+            "start": 2.1,
+            "end": 2.38
+          },
+          {
+            "word": "Example",
+            "start": 2.44,
+            "end": 2.72
+          },
+          {
+            "word": "Bourbon",
+            "start": 2.78,
+            "end": 3.06
+          },
+          {
+            "word": "Tours",
+            "start": 3.12,
+            "end": 3.4
+          },
+          {
+            "word": "recap",
+            "start": 3.46,
+            "end": 3.74
+          },
+          {
+            "word": "line.",
+            "start": 3.8,
+            "end": 4.08
+          },
+          {
+            "word": "Quick",
+            "start": 4.14,
+            "end": 4.42
+          },
+          {
+            "word": "heads",
+            "start": 4.48,
+            "end": 4.76
+          },
+          {
+            "word": "up,",
+            "start": 4.82,
+            "end": 5.1
+          },
+          {
+            "word": "this",
+            "start": 5.16,
+            "end": 5.44
+          },
+          {
+            "word": "call's",
+            "start": 5.5,
+            "end": 5.78
+          },
+          {
+            "word": "recorded",
+            "start": 5.84,
+            "end": 6.12
+          },
+          {
+            "word": "so",
+            "start": 6.18,
+            "end": 6.46
+          },
+          {
+            "word": "I",
+            "start": 6.52,
+            "end": 6.8
+          },
+          {
+            "word": "can",
+            "start": 6.86,
+            "end": 7.14
+          },
+          {
+            "word": "write",
+            "start": 7.2,
+            "end": 7.48
+          },
+          {
+            "word": "it",
+            "start": 7.54,
+            "end": 7.82
+          },
+          {
+            "word": "up",
+            "start": 7.88,
+            "end": 8.16
+          },
+          {
+            "word": "for",
+            "start": 8.22,
+            "end": 8.5
+          },
+          {
+            "word": "the",
+            "start": 8.56,
+            "end": 8.84
+          },
+          {
+            "word": "office.",
+            "start": 8.9,
+            "end": 9.18
+          },
+          {
+            "word": "How'd",
+            "start": 9.24,
+            "end": 9.52
+          },
+          {
+            "word": "the",
+            "start": 9.58,
+            "end": 9.86
+          },
+          {
+            "word": "tour",
+            "start": 9.92,
+            "end": 10.2
+          },
+          {
+            "word": "go",
+            "start": 10.26,
+            "end": 10.54
+          },
+          {
+            "word": "today?",
+            "start": 10.6,
+            "end": 10.88
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Pretty good overall. It was that group of ten, a fortieth birthday. Real easy bunch. They loved Copper Run, like, would not stop talking about the guide there.",
+        "words": [
+          {
+            "word": "Pretty",
+            "start": 11.54,
+            "end": 11.82
+          },
+          {
+            "word": "good",
+            "start": 11.88,
+            "end": 12.16
+          },
+          {
+            "word": "overall.",
+            "start": 12.22,
+            "end": 12.5
+          },
+          {
+            "word": "It",
+            "start": 12.56,
+            "end": 12.84
+          },
+          {
+            "word": "was",
+            "start": 12.9,
+            "end": 13.18
+          },
+          {
+            "word": "that",
+            "start": 13.24,
+            "end": 13.52
+          },
+          {
+            "word": "group",
+            "start": 13.58,
+            "end": 13.86
+          },
+          {
+            "word": "of",
+            "start": 13.92,
+            "end": 14.2
+          },
+          {
+            "word": "ten,",
+            "start": 14.26,
+            "end": 14.54
+          },
+          {
+            "word": "a",
+            "start": 14.6,
+            "end": 14.88
+          },
+          {
+            "word": "fortieth",
+            "start": 14.94,
+            "end": 15.22
+          },
+          {
+            "word": "birthday.",
+            "start": 15.28,
+            "end": 15.56
+          },
+          {
+            "word": "Real",
+            "start": 15.62,
+            "end": 15.9
+          },
+          {
+            "word": "easy",
+            "start": 15.96,
+            "end": 16.24
+          },
+          {
+            "word": "bunch.",
+            "start": 16.3,
+            "end": 16.58
+          },
+          {
+            "word": "They",
+            "start": 16.64,
+            "end": 16.92
+          },
+          {
+            "word": "loved",
+            "start": 16.98,
+            "end": 17.26
+          },
+          {
+            "word": "Copper",
+            "start": 17.32,
+            "end": 17.6
+          },
+          {
+            "word": "Run,",
+            "start": 17.66,
+            "end": 17.94
+          },
+          {
+            "word": "like,",
+            "start": 18.0,
+            "end": 18.28
+          },
+          {
+            "word": "would",
+            "start": 18.34,
+            "end": 18.62
+          },
+          {
+            "word": "not",
+            "start": 18.68,
+            "end": 18.96
+          },
+          {
+            "word": "stop",
+            "start": 19.02,
+            "end": 19.3
+          },
+          {
+            "word": "talking",
+            "start": 19.36,
+            "end": 19.64
+          },
+          {
+            "word": "about",
+            "start": 19.7,
+            "end": 19.98
+          },
+          {
+            "word": "the",
+            "start": 20.04,
+            "end": 20.32
+          },
+          {
+            "word": "guide",
+            "start": 20.38,
+            "end": 20.66
+          },
+          {
+            "word": "there.",
+            "start": 20.72,
+            "end": 21.0
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Mm-hmm. What did they like about it?",
+        "words": [
+          {
+            "word": "Mm-hmm.",
+            "start": 21.66,
+            "end": 21.94
+          },
+          {
+            "word": "What",
+            "start": 22.0,
+            "end": 22.28
+          },
+          {
+            "word": "did",
+            "start": 22.34,
+            "end": 22.62
+          },
+          {
+            "word": "they",
+            "start": 22.68,
+            "end": 22.96
+          },
+          {
+            "word": "like",
+            "start": 23.02,
+            "end": 23.3
+          },
+          {
+            "word": "about",
+            "start": 23.36,
+            "end": 23.64
+          },
+          {
+            "word": "it?",
+            "start": 23.7,
+            "end": 23.98
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "She took them back into the barrel room, which I guess isn't on the normal tour. They bought a pile of bottles after. Old Limestone was the rough one though. We got there on time and still waited, I want to say thirty-five minutes, because they'd double booked the two o'clock slot.",
+        "words": [
+          {
+            "word": "She",
+            "start": 24.64,
+            "end": 24.92
+          },
+          {
+            "word": "took",
+            "start": 24.98,
+            "end": 25.26
+          },
+          {
+            "word": "them",
+            "start": 25.32,
+            "end": 25.6
+          },
+          {
+            "word": "back",
+            "start": 25.66,
+            "end": 25.94
+          },
+          {
+            "word": "into",
+            "start": 26.0,
+            "end": 26.28
+          },
+          {
+            "word": "the",
+            "start": 26.34,
+            "end": 26.62
+          },
+          {
+            "word": "barrel",
+            "start": 26.68,
+            "end": 26.96
+          },
+          {
+            "word": "room,",
+            "start": 27.02,
+            "end": 27.3
+          },
+          {
+            "word": "which",
+            "start": 27.36,
+            "end": 27.64
+          },
+          {
+            "word": "I",
+            "start": 27.7,
+            "end": 27.98
+          },
+          {
+            "word": "guess",
+            "start": 28.04,
+            "end": 28.32
+          },
+          {
+            "word": "isn't",
+            "start": 28.38,
+            "end": 28.66
+          },
+          {
+            "word": "on",
+            "start": 28.72,
+            "end": 29.0
+          },
+          {
+            "word": "the",
+            "start": 29.06,
+            "end": 29.34
+          },
+          {
+            "word": "normal",
+            "start": 29.4,
+            "end": 29.68
+          },
+          {
+            "word": "tour.",
+            "start": 29.74,
+            "end": 30.02
+          },
+          {
+            "word": "They",
+            "start": 30.08,
+            "end": 30.36
+          },
+          {
+            "word": "bought",
+            "start": 30.42,
+            "end": 30.7
+          },
+          {
+            "word": "a",
+            "start": 30.76,
+            "end": 31.04
+          },
+          {
+            "word": "pile",
+            "start": 31.1,
+            "end": 31.38
+          },
+          {
+            "word": "of",
+            "start": 31.44,
+            "end": 31.72
+          },
+          {
+            "word": "bottles",
+            "start": 31.78,
+            "end": 32.06
+          },
+          {
+            "word": "after.",
+            "start": 32.12,
+            "end": 32.4
+          },
+          {
+            "word": "Old",
+            "start": 32.46,
+            "end": 32.74
+          },
+          {
+            "word": "Limestone",
+            "start": 32.8,
+            "end": 33.08
+          },
+          {
+            "word": "was",
+            "start": 33.14,
+            "end": 33.42
+          },
+          {
+            "word": "the",
+            "start": 33.48,
+            "end": 33.76
+          },
+          {
+            "word": "rough",
+            "start": 33.82,
+            "end": 34.1
+          },
+          {
+            "word": "one",
+            "start": 34.16,
+            "end": 34.44
+          },
+          {
+            "word": "though.",
+            "start": 34.5,
+            "end": 34.78
+          },
+          {
+            "word": "We",
+            "start": 34.84,
+            "end": 35.12
+          },
+          {
+            "word": "got",
+            "start": 35.18,
+            "end": 35.46
+          },
+          {
+            "word": "there",
+            "start": 35.52,
+            "end": 35.8
+          },
+          {
+            "word": "on",
+            "start": 35.86,
+            "end": 36.14
+          },
+          {
+            "word": "time",
+            "start": 36.2,
+            "end": 36.48
+          },
+          {
+            "word": "and",
+            "start": 36.54,
+            "end": 36.82
+          },
+          {
+            "word": "still",
+            "start": 36.88,
+            "end": 37.16
+          },
+          {
+            "word": "waited,",
+            "start": 37.22,
+            "end": 37.5
+          },
+          {
+            "word": "I",
+            "start": 37.56,
+            "end": 37.84
+          },
+          {
+            "word": "want",
+            "start": 37.9,
+            "end": 38.18
+          },
+          {
+            "word": "to",
+            "start": 38.24,
+            "end": 38.52
+          },
+          {
+            "word": "say",
+            "start": 38.58,
+            "end": 38.86
+          },
+          {
+            "word": "thirty-five",
+            "start": 38.92,
+            "end": 39.2
+          },
+          {
+            "word": "minutes,",
+            "start": 39.26,
+            "end": 39.54
+          },
+          {
+            "word": "because",
+            "start": 39.6,
+            "end": 39.88
+          },
+          {
+            "word": "they'd",
+            "start": 39.94,
+            "end": 40.22
+          },
+          {
+            "word": "double",
+            "start": 40.28,
+            "end": 40.56
+          },
+          {
+            "word": "booked",
+            "start": 40.62,
+            "end": 40.9
+          },
+          {
+            "word": "the",
+            "start": 40.96,
+            "end": 41.24
+          },
+          {
+            "word": "two",
+            "start": 41.3,
+            "end": 41.58
+          },
+          {
+            "word": "o'clock",
+            "start": 41.64,
+            "end": 41.92
+          },
+          {
+            "word": "slot.",
+            "start": 41.98,
+            "end": 42.26
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Got it. Did that throw off the rest of the day?",
+        "words": [
+          {
+            "word": "Got",
+            "start": 42.92,
+            "end": 43.2
+          },
+          {
+            "word": "it.",
+            "start": 43.26,
+            "end": 43.54
+          },
+          {
+            "word": "Did",
+            "start": 43.6,
+            "end": 43.88
+          },
+          {
+            "word": "that",
+            "start": 43.94,
+            "end": 44.22
+          },
+          {
+            "word": "throw",
+            "start": 44.28,
+            "end": 44.56
+          },
+          {
+            "word": "off",
+            "start": 44.62,
+            "end": 44.9
+          },
+          {
+            "word": "the",
+            "start": 44.96,
+            "end": 45.24
+          },
+          {
+            "word": "rest",
+            "start": 45.3,
+            "end": 45.58
+          },
+          {
+            "word": "of",
+            "start": 45.64,
+            "end": 45.92
+          },
+          {
+            "word": "the",
+            "start": 45.98,
+            "end": 46.26
+          },
+          {
+            "word": "day?",
+            "start": 46.32,
+            "end": 46.6
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "We had to skip the last photo stop to get them to dinner on time. Nobody complained but I felt bad.",
+        "words": [
+          {
+            "word": "We",
+            "start": 47.26,
+            "end": 47.54
+          },
+          {
+            "word": "had",
+            "start": 47.6,
+            "end": 47.88
+          },
+          {
+            "word": "to",
+            "start": 47.94,
+            "end": 48.22
+          },
+          {
+            "word": "skip",
+            "start": 48.28,
+            "end": 48.56
+          },
+          {
+            "word": "the",
+            "start": 48.62,
+            "end": 48.9
+          },
+          {
+            "word": "last",
+            "start": 48.96,
+            "end": 49.24
+          },
+          {
+            "word": "photo",
+            "start": 49.3,
+            "end": 49.58
+          },
+          {
+            "word": "stop",
+            "start": 49.64,
+            "end": 49.92
+          },
+          {
+            "word": "to",
+            "start": 49.98,
+            "end": 50.26
+          },
+          {
+            "word": "get",
+            "start": 50.32,
+            "end": 50.6
+          },
+          {
+            "word": "them",
+            "start": 50.66,
+            "end": 50.94
+          },
+          {
+            "word": "to",
+            "start": 51.0,
+            "end": 51.28
+          },
+          {
+            "word": "dinner",
+            "start": 51.34,
+            "end": 51.62
+          },
+          {
+            "word": "on",
+            "start": 51.68,
+            "end": 51.96
+          },
+          {
+            "word": "time.",
+            "start": 52.02,
+            "end": 52.3
+          },
+          {
+            "word": "Nobody",
+            "start": 52.36,
+            "end": 52.64
+          },
+          {
+            "word": "complained",
+            "start": 52.7,
+            "end": 52.98
+          },
+          {
+            "word": "but",
+            "start": 53.04,
+            "end": 53.32
+          },
+          {
+            "word": "I",
+            "start": 53.38,
+            "end": 53.66
+          },
+          {
+            "word": "felt",
+            "start": 53.72,
+            "end": 54.0
+          },
+          {
+            "word": "bad.",
+            "start": 54.06,
+            "end": 54.34
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "That makes sense. Did anybody mention booking again, or ask for anything we don't do?",
+        "words": [
+          {
+            "word": "That",
+            "start": 55.0,
+            "end": 55.28
+          },
+          {
+            "word": "makes",
+            "start": 55.34,
+            "end": 55.62
+          },
+          {
+            "word": "sense.",
+            "start": 55.68,
+            "end": 55.96
+          },
+          {
+            "word": "Did",
+            "start": 56.02,
+            "end": 56.3
+          },
+          {
+            "word": "anybody",
+            "start": 56.36,
+            "end": 56.64
+          },
+          {
+            "word": "mention",
+            "start": 56.7,
+            "end": 56.98
+          },
+          {
+            "word": "booking",
+            "start": 57.04,
+            "end": 57.32
+          },
+          {
+            "word": "again,",
+            "start": 57.38,
+            "end": 57.66
+          },
+          {
+            "word": "or",
+            "start": 57.72,
+            "end": 58.0
+          },
+          {
+            "word": "ask",
+            "start": 58.06,
+            "end": 58.34
+          },
+          {
+            "word": "for",
+            "start": 58.4,
+            "end": 58.68
+          },
+          {
+            "word": "anything",
+            "start": 58.74,
+            "end": 59.02
+          },
+          {
+            "word": "we",
+            "start": 59.08,
+            "end": 59.36
+          },
+          {
+            "word": "don't",
+            "start": 59.42,
+            "end": 59.7
+          },
+          {
+            "word": "do?",
+            "start": 59.76,
+            "end": 60.04
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Yeah, actually. The one who set it all up, Priya, she said her company does a client thing every spring and asked if we do two-day trips. I told her to call the office. Oh, and a couple of them asked if we go out to Hollow Creek. I'd never heard of it.",
+        "words": [
+          {
+            "word": "Yeah,",
+            "start": 60.7,
+            "end": 60.98
+          },
+          {
+            "word": "actually.",
+            "start": 61.04,
+            "end": 61.32
+          },
+          {
+            "word": "The",
+            "start": 61.38,
+            "end": 61.66
+          },
+          {
+            "word": "one",
+            "start": 61.72,
+            "end": 62.0
+          },
+          {
+            "word": "who",
+            "start": 62.06,
+            "end": 62.34
+          },
+          {
+            "word": "set",
+            "start": 62.4,
+            "end": 62.68
+          },
+          {
+            "word": "it",
+            "start": 62.74,
+            "end": 63.02
+          },
+          {
+            "word": "all",
+            "start": 63.08,
+            "end": 63.36
+          },
+          {
+            "word": "up,",
+            "start": 63.42,
+            "end": 63.7
+          },
+          {
+            "word": "Priya,",
+            "start": 63.76,
+            "end": 64.04
+          },
+          {
+            "word": "she",
+            "start": 64.1,
+            "end": 64.38
+          },
+          {
+            "word": "said",
+            "start": 64.44,
+            "end": 64.72
+          },
+          {
+            "word": "her",
+            "start": 64.78,
+            "end": 65.06
+          },
+          {
+            "word": "company",
+            "start": 65.12,
+            "end": 65.4
+          },
+          {
+            "word": "does",
+            "start": 65.46,
+            "end": 65.74
+          },
+          {
+            "word": "a",
+            "start": 65.8,
+            "end": 66.08
+          },
+          {
+            "word": "client",
+            "start": 66.14,
+            "end": 66.42
+          },
+          {
+            "word": "thing",
+            "start": 66.48,
+            "end": 66.76
+          },
+          {
+            "word": "every",
+            "start": 66.82,
+            "end": 67.1
+          },
+          {
+            "word": "spring",
+            "start": 67.16,
+            "end": 67.44
+          },
+          {
+            "word": "and",
+            "start": 67.5,
+            "end": 67.78
+          },
+          {
+            "word": "asked",
+            "start": 67.84,
+            "end": 68.12
+          },
+          {
+            "word": "if",
+            "start": 68.18,
+            "end": 68.46
+          },
+          {
+            "word": "we",
+            "start": 68.52,
+            "end": 68.8
+          },
+          {
+            "word": "do",
+            "start": 68.86,
+            "end": 69.14
+          },
+          {
+            "word": "two-day",
+            "start": 69.2,
+            "end": 69.48
+          },
+          {
+            "word": "trips.",
+            "start": 69.54,
+            "end": 69.82
+          },
+          {
+            "word": "I",
+            "start": 69.88,
+            "end": 70.16
+          },
+          {
+            "word": "told",
+            "start": 70.22,
+            "end": 70.5
+          },
+          {
+            "word": "her",
+            "start": 70.56,
+            "end": 70.84
+          },
+          {
+            "word": "to",
+            "start": 70.9,
+            "end": 71.18
+          },
+          {
+            "word": "call",
+            "start": 71.24,
+            "end": 71.52
+          },
+          {
+            "word": "the",
+            "start": 71.58,
+            "end": 71.86
+          },
+          {
+            "word": "office.",
+            "start": 71.92,
+            "end": 72.2
+          },
+          {
+            "word": "Oh,",
+            "start": 72.26,
+            "end": 72.54
+          },
+          {
+            "word": "and",
+            "start": 72.6,
+            "end": 72.88
+          },
+          {
+            "word": "a",
+            "start": 72.94,
+            "end": 73.22
+          },
+          {
+            "word": "couple",
+            "start": 73.28,
+            "end": 73.56
+          },
+          {
+            "word": "of",
+            "start": 73.62,
+            "end": 73.9
+          },
+          {
+            "word": "them",
+            "start": 73.96,
+            "end": 74.24
+          },
+          {
+            "word": "asked",
+            "start": 74.3,
+            "end": 74.58
+          },
+          {
+            "word": "if",
+            "start": 74.64,
+            "end": 74.92
+          },
+          {
+            "word": "we",
+            "start": 74.98,
+            "end": 75.26
+          },
+          {
+            "word": "go",
+            "start": 75.32,
+            "end": 75.6
+          },
+          {
+            "word": "out",
+            "start": 75.66,
+            "end": 75.94
+          },
+          {
+            "word": "to",
+            "start": 76.0,
+            "end": 76.28
+          },
+          {
+            "word": "Hollow",
+            "start": 76.34,
+            "end": 76.62
+          },
+          {
+            "word": "Creek.",
+            "start": 76.68,
+            "end": 76.96
+          },
+          {
+            "word": "I'd",
+            "start": 77.02,
+            "end": 77.3
+          },
+          {
+            "word": "never",
+            "start": 77.36,
+            "end": 77.64
+          },
+          {
+            "word": "heard",
+            "start": 77.7,
+            "end": 77.98
+          },
+          {
+            "word": "of",
+            "start": 78.04,
+            "end": 78.32
+          },
+          {
+            "word": "it.",
+            "start": 78.38,
+            "end": 78.66
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Okay, I'll pass both of those along. Anything with the vehicle?",
+        "words": [
+          {
+            "word": "Okay,",
+            "start": 79.32,
+            "end": 79.6
+          },
+          {
+            "word": "I'll",
+            "start": 79.66,
+            "end": 79.94
+          },
+          {
+            "word": "pass",
+            "start": 80.0,
+            "end": 80.28
+          },
+          {
+            "word": "both",
+            "start": 80.34,
+            "end": 80.62
+          },
+          {
+            "word": "of",
+            "start": 80.68,
+            "end": 80.96
+          },
+          {
+            "word": "those",
+            "start": 81.02,
+            "end": 81.3
+          },
+          {
+            "word": "along.",
+            "start": 81.36,
+            "end": 81.64
+          },
+          {
+            "word": "Anything",
+            "start": 81.7,
+            "end": 81.98
+          },
+          {
+            "word": "with",
+            "start": 82.04,
+            "end": 82.32
+          },
+          {
+            "word": "the",
+            "start": 82.38,
+            "end": 82.66
+          },
+          {
+            "word": "vehicle?",
+            "start": 82.72,
+            "end": 83.0
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "The side door on the second Sprinter is sticking again. You have to slam it. Somebody's going to think it's closed when it isn't.",
+        "words": [
+          {
+            "word": "The",
+            "start": 83.66,
+            "end": 83.94
+          },
+          {
+            "word": "side",
+            "start": 84.0,
+            "end": 84.28
+          },
+          {
+            "word": "door",
+            "start": 84.34,
+            "end": 84.62
+          },
+          {
+            "word": "on",
+            "start": 84.68,
+            "end": 84.96
+          },
+          {
+            "word": "the",
+            "start": 85.02,
+            "end": 85.3
+          },
+          {
+            "word": "second",
+            "start": 85.36,
+            "end": 85.64
+          },
+          {
+            "word": "Sprinter",
+            "start": 85.7,
+            "end": 85.98
+          },
+          {
+            "word": "is",
+            "start": 86.04,
+            "end": 86.32
+          },
+          {
+            "word": "sticking",
+            "start": 86.38,
+            "end": 86.66
+          },
+          {
+            "word": "again.",
+            "start": 86.72,
+            "end": 87.0
+          },
+          {
+            "word": "You",
+            "start": 87.06,
+            "end": 87.34
+          },
+          {
+            "word": "have",
+            "start": 87.4,
+            "end": 87.68
+          },
+          {
+            "word": "to",
+            "start": 87.74,
+            "end": 88.02
+          },
+          {
+            "word": "slam",
+            "start": 88.08,
+            "end": 88.36
+          },
+          {
+            "word": "it.",
+            "start": 88.42,
+            "end": 88.7
+          },
+          {
+            "word": "Somebody's",
+            "start": 88.76,
+            "end": 89.04
+          },
+          {
+            "word": "going",
+            "start": 89.1,
+            "end": 89.38
+          },
+          {
+            "word": "to",
+            "start": 89.44,
+            "end": 89.72
+          },
+          {
+            "word": "think",
+            "start": 89.78,
+            "end": 90.06
+          },
+          {
+            "word": "it's",
+            "start": 90.12,
+            "end": 90.4
+          },
+          {
+            "word": "closed",
+            "start": 90.46,
+            "end": 90.74
+          },
+          {
+            "word": "when",
+            "start": 90.8,
+            "end": 91.08
+          },
+          {
+            "word": "it",
+            "start": 91.14,
+            "end": 91.42
+          },
+          {
+            "word": "isn't.",
+            "start": 91.48,
+            "end": 91.76
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Got it, the side door on the second Sprinter. Hear or see anything about other tour companies out there?",
+        "words": [
+          {
+            "word": "Got",
+            "start": 92.42,
+            "end": 92.7
+          },
+          {
+            "word": "it,",
+            "start": 92.76,
+            "end": 93.04
+          },
+          {
+            "word": "the",
+            "start": 93.1,
+            "end": 93.38
+          },
+          {
+            "word": "side",
+            "start": 93.44,
+            "end": 93.72
+          },
+          {
+            "word": "door",
+            "start": 93.78,
+            "end": 94.06
+          },
+          {
+            "word": "on",
+            "start": 94.12,
+            "end": 94.4
+          },
+          {
+            "word": "the",
+            "start": 94.46,
+            "end": 94.74
+          },
+          {
+            "word": "second",
+            "start": 94.8,
+            "end": 95.08
+          },
+          {
+            "word": "Sprinter.",
+            "start": 95.14,
+            "end": 95.42
+          },
+          {
+            "word": "Hear",
+            "start": 95.48,
+            "end": 95.76
+          },
+          {
+            "word": "or",
+            "start": 95.82,
+            "end": 96.1
+          },
+          {
+            "word": "see",
+            "start": 96.16,
+            "end": 96.44
+          },
+          {
+            "word": "anything",
+            "start": 96.5,
+            "end": 96.78
+          },
+          {
+            "word": "about",
+            "start": 96.84,
+            "end": 97.12
+          },
+          {
+            "word": "other",
+            "start": 97.18,
+            "end": 97.46
+          },
+          {
+            "word": "tour",
+            "start": 97.52,
+            "end": 97.8
+          },
+          {
+            "word": "companies",
+            "start": 97.86,
+            "end": 98.14
+          },
+          {
+            "word": "out",
+            "start": 98.2,
+            "end": 98.48
+          },
+          {
+            "word": "there?",
+            "start": 98.54,
+            "end": 98.82
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Barrel Road had two vans at Copper Run. One of our guests said they'd priced them out and Barrel Road was about twenty bucks a head cheaper, but they don't do pickup at the hotel.",
+        "words": [
+          {
+            "word": "Barrel",
+            "start": 99.48,
+            "end": 99.76
+          },
+          {
+            "word": "Road",
+            "start": 99.82,
+            "end": 100.1
+          },
+          {
+            "word": "had",
+            "start": 100.16,
+            "end": 100.44
+          },
+          {
+            "word": "two",
+            "start": 100.5,
+            "end": 100.78
+          },
+          {
+            "word": "vans",
+            "start": 100.84,
+            "end": 101.12
+          },
+          {
+            "word": "at",
+            "start": 101.18,
+            "end": 101.46
+          },
+          {
+            "word": "Copper",
+            "start": 101.52,
+            "end": 101.8
+          },
+          {
+            "word": "Run.",
+            "start": 101.86,
+            "end": 102.14
+          },
+          {
+            "word": "One",
+            "start": 102.2,
+            "end": 102.48
+          },
+          {
+            "word": "of",
+            "start": 102.54,
+            "end": 102.82
+          },
+          {
+            "word": "our",
+            "start": 102.88,
+            "end": 103.16
+          },
+          {
+            "word": "guests",
+            "start": 103.22,
+            "end": 103.5
+          },
+          {
+            "word": "said",
+            "start": 103.56,
+            "end": 103.84
+          },
+          {
+            "word": "they'd",
+            "start": 103.9,
+            "end": 104.18
+          },
+          {
+            "word": "priced",
+            "start": 104.24,
+            "end": 104.52
+          },
+          {
+            "word": "them",
+            "start": 104.58,
+            "end": 104.86
+          },
+          {
+            "word": "out",
+            "start": 104.92,
+            "end": 105.2
+          },
+          {
+            "word": "and",
+            "start": 105.26,
+            "end": 105.54
+          },
+          {
+            "word": "Barrel",
+            "start": 105.6,
+            "end": 105.88
+          },
+          {
+            "word": "Road",
+            "start": 105.94,
+            "end": 106.22
+          },
+          {
+            "word": "was",
+            "start": 106.28,
+            "end": 106.56
+          },
+          {
+            "word": "about",
+            "start": 106.62,
+            "end": 106.9
+          },
+          {
+            "word": "twenty",
+            "start": 106.96,
+            "end": 107.24
+          },
+          {
+            "word": "bucks",
+            "start": 107.3,
+            "end": 107.58
+          },
+          {
+            "word": "a",
+            "start": 107.64,
+            "end": 107.92
+          },
+          {
+            "word": "head",
+            "start": 107.98,
+            "end": 108.26
+          },
+          {
+            "word": "cheaper,",
+            "start": 108.32,
+            "end": 108.6
+          },
+          {
+            "word": "but",
+            "start": 108.66,
+            "end": 108.94
+          },
+          {
+            "word": "they",
+            "start": 109.0,
+            "end": 109.28
+          },
+          {
+            "word": "don't",
+            "start": 109.34,
+            "end": 109.62
+          },
+          {
+            "word": "do",
+            "start": 109.68,
+            "end": 109.96
+          },
+          {
+            "word": "pickup",
+            "start": 110.02,
+            "end": 110.3
+          },
+          {
+            "word": "at",
+            "start": 110.36,
+            "end": 110.64
+          },
+          {
+            "word": "the",
+            "start": 110.7,
+            "end": 110.98
+          },
+          {
+            "word": "hotel.",
+            "start": 111.04,
+            "end": 111.32
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Good to know. Anything else before I let you go?",
+        "words": [
+          {
+            "word": "Good",
+            "start": 111.98,
+            "end": 112.26
+          },
+          {
+            "word": "to",
+            "start": 112.32,
+            "end": 112.6
+          },
+          {
+            "word": "know.",
+            "start": 112.66,
+            "end": 112.94
+          },
+          {
+            "word": "Anything",
+            "start": 113.0,
+            "end": 113.28
+          },
+          {
+            "word": "else",
+            "start": 113.34,
+            "end": 113.62
+          },
+          {
+            "word": "before",
+            "start": 113.68,
+            "end": 113.96
+          },
+          {
+            "word": "I",
+            "start": 114.02,
+            "end": 114.3
+          },
+          {
+            "word": "let",
+            "start": 114.36,
+            "end": 114.64
+          },
+          {
+            "word": "you",
+            "start": 114.7,
+            "end": 114.98
+          },
+          {
+            "word": "go?",
+            "start": 115.04,
+            "end": 115.32
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Off the record, I think the new guy at the Old Limestone front desk has no idea what he's doing. Don't write that down.",
+        "words": [
+          {
+            "word": "Off",
+            "start": 115.98,
+            "end": 116.26
+          },
+          {
+            "word": "the",
+            "start": 116.32,
+            "end": 116.6
+          },
+          {
+            "word": "record,",
+            "start": 116.66,
+            "end": 116.94
+          },
+          {
+            "word": "I",
+            "start": 117.0,
+            "end": 117.28
+          },
+          {
+            "word": "think",
+            "start": 117.34,
+            "end": 117.62
+          },
+          {
+            "word": "the",
+            "start": 117.68,
+            "end": 117.96
+          },
+          {
+            "word": "new",
+            "start": 118.02,
+            "end": 118.3
+          },
+          {
+            "word": "guy",
+            "start": 118.36,
+            "end": 118.64
+          },
+          {
+            "word": "at",
+            "start": 118.7,
+            "end": 118.98
+          },
+          {
+            "word": "the",
+            "start": 119.04,
+            "end": 119.32
+          },
+          {
+            "word": "Old",
+            "start": 119.38,
+            "end": 119.66
+          },
+          {
+            "word": "Limestone",
+            "start": 119.72,
+            "end": 120.0
+          },
+          {
+            "word": "front",
+            "start": 120.06,
+            "end": 120.34
+          },
+          {
+            "word": "desk",
+            "start": 120.4,
+            "end": 120.68
+          },
+          {
+            "word": "has",
+            "start": 120.74,
+            "end": 121.02
+          },
+          {
+            "word": "no",
+            "start": 121.08,
+            "end": 121.36
+          },
+          {
+            "word": "idea",
+            "start": 121.42,
+            "end": 121.7
+          },
+          {
+            "word": "what",
+            "start": 121.76,
+            "end": 122.04
+          },
+          {
+            "word": "he's",
+            "start": 122.1,
+            "end": 122.38
+          },
+          {
+            "word": "doing.",
+            "start": 122.44,
+            "end": 122.72
+          },
+          {
+            "word": "Don't",
+            "start": 122.78,
+            "end": 123.06
+          },
+          {
+            "word": "write",
+            "start": 123.12,
+            "end": 123.4
+          },
+          {
+            "word": "that",
+            "start": 123.46,
+            "end": 123.74
+          },
+          {
+            "word": "down.",
+            "start": 123.8,
+            "end": 124.08
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "content": "Okay, I'll leave that out. Thanks, Dana. I'll pass the rest along.",
+        "words": [
+          {
+            "word": "Okay,",
+            "start": 124.74,
+            "end": 125.02
+          },
+          {
+            "word": "I'll",
+            "start": 125.08,
+            "end": 125.36
+          },
+          {
+            "word": "leave",
+            "start": 125.42,
+            "end": 125.7
+          },
+          {
+            "word": "that",
+            "start": 125.76,
+            "end": 126.04
+          },
+          {
+            "word": "out.",
+            "start": 126.1,
+            "end": 126.38
+          },
+          {
+            "word": "Thanks,",
+            "start": 126.44,
+            "end": 126.72
+          },
+          {
+            "word": "Dana.",
+            "start": 126.78,
+            "end": 127.06
+          },
+          {
+            "word": "I'll",
+            "start": 127.12,
+            "end": 127.4
+          },
+          {
+            "word": "pass",
+            "start": 127.46,
+            "end": 127.74
+          },
+          {
+            "word": "the",
+            "start": 127.8,
+            "end": 128.08
+          },
+          {
+            "word": "rest",
+            "start": 128.14,
+            "end": 128.42
+          },
+          {
+            "word": "along.",
+            "start": 128.48,
+            "end": 128.76
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Thanks, June.",
+        "words": [
+          {
+            "word": "Thanks,",
+            "start": 129.42,
+            "end": 129.7
+          },
+          {
+            "word": "June.",
+            "start": 129.76,
+            "end": 130.04
+          }
+        ]
+      }
+    ],
+    "data_storage_setting": "everything"
+  }
+}

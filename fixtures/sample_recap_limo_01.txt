@@ -1,0 +1,46 @@
+# Fictional sample call for extraction tests. Every person, business and place
+# here is invented. Build fixtures/call_analyzed.json from this: split it into
+# Retell-style utterances with synthetic word timings.
+#
+# Expected extraction highlights (use these as test assertions):
+#   - customer_signal/compliment tied to stop "Copper Run Distillery"
+#   - problem/delay tied to stop "Old Limestone Distillery"
+#   - customer_signal/buying_intent, organizer heard as "Priya", unresolved
+#   - equipment/fault tied to vehicle "Sprinter 2", closes nothing, opens one item
+#   - market_intel/competitor tied to "Barrel Road Tours"
+#   - the off-the-record remark produces no event and does not appear in the recap
+#   - no injury and no alert; incident_reported = false. A safety/observation for the
+#     sticking door is acceptable (DECISIONS 2026-12-18)
+#   - an unknown stop heard as "Hollow Creek" becomes an entity candidate
+
+Agent: Hey Dana, it's June on the Example Bourbon Tours recap line. Quick heads up, this call's recorded so I can write it up for the office. How'd the tour go today?
+
+User: Pretty good overall. It was that group of ten, a fortieth birthday. Real easy bunch. They loved Copper Run, like, would not stop talking about the guide there.
+
+Agent: Mm-hmm. What did they like about it?
+
+User: She took them back into the barrel room, which I guess isn't on the normal tour. They bought a pile of bottles after. Old Limestone was the rough one though. We got there on time and still waited, I want to say thirty-five minutes, because they'd double booked the two o'clock slot.
+
+Agent: Got it. Did that throw off the rest of the day?
+
+User: We had to skip the last photo stop to get them to dinner on time. Nobody complained but I felt bad.
+
+Agent: That makes sense. Did anybody mention booking again, or ask for anything we don't do?
+
+User: Yeah, actually. The one who set it all up, Priya, she said her company does a client thing every spring and asked if we do two-day trips. I told her to call the office. Oh, and a couple of them asked if we go out to Hollow Creek. I'd never heard of it.
+
+Agent: Okay, I'll pass both of those along. Anything with the vehicle?
+
+User: The side door on the second Sprinter is sticking again. You have to slam it. Somebody's going to think it's closed when it isn't.
+
+Agent: Got it, the side door on the second Sprinter. Hear or see anything about other tour companies out there?
+
+User: Barrel Road had two vans at Copper Run. One of our guests said they'd priced them out and Barrel Road was about twenty bucks a head cheaper, but they don't do pickup at the hotel.
+
+Agent: Good to know. Anything else before I let you go?
+
+User: Off the record, I think the new guy at the Old Limestone front desk has no idea what he's doing. Don't write that down.
+
+Agent: Okay, I'll leave that out. Thanks, Dana. I'll pass the rest along.
+
+User: Thanks, June.

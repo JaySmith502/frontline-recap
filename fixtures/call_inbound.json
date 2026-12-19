@@ -1,0 +1,11 @@
+{
+  "event": "call_inbound",
+  "event_timestamp": 1797545998000,
+  "call_inbound": {
+    "call_id": "call_example_bourbon_0001",
+    "agent_id": "agent_example_bourbon_tours",
+    "agent_version": 1,
+    "from_number": "+15025550101",
+    "to_number": "+15025550100"
+  }
+}
